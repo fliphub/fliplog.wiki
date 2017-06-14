@@ -1,3 +1,32 @@
+> 📝 👣  _someday, I would like to do a factoryChain that auto-echos based on an ast walk of what methods get called before they are called_
+
+
+### fmtobj
+![fmtobj](https://github.com/queckezz/fmt-obj/raw/master/intro.png)
+
+[🔗 fmtobj][fmtobj] options, nice to use for
+
+
+### prettyformat
+
+- [🔗 prettyformat][prettyformat]
+
+> not the prettiest colors, but good indentation & very fast
+
+<img width="500" alt="screen shot 2017-06-14 at 3 09 14 am" src="https://user-images.githubusercontent.com/4022631/27127233-05c165fe-50af-11e7-9039-2aa3c8369445.png">
+
+## pretty errors
+
+<img width="929" alt="screen shot 2017-06-14 at 4 10 00 am" src="https://user-images.githubusercontent.com/4022631/27129493-696801be-50b7-11e7-986f-ea755d6ce2f7.png">
+
+
+### [🔗 🆙 diff got an upgrade](https://github.com/fliphub/fliplog/blob/master/README.md#️-diff)
+### [🔗 🆙 filtering also got improved](#-filtering)
+### [🔗 🌲 tree](#-tree)
+### [🔗 cleaner](#-cleaner)
+
+
+
 ### `.set('logger', console.log)`
 > all output goes to this from `.echo`, defaults to console.log
 
