@@ -104,6 +104,28 @@ log
 ### 🐴 `.forceEcho()`
 > ignores filtering, silencing, etc, this is used privately at the end stages after optimized checks pass, use with caution only when debugging
 
--------
-(end of new stuff)
+------- need to even just begin these docs ----
+- [ ] [ansi][ansi]
+- [ ] .colored (chalk)
+- [ ] [prettysize][prettysize]
+- [ ] catchAndThrow
+- [ ] listr
+- [ ] retro
+- [ ] charm
+- [ ] [sprintf][sprintf]
+  - .addTemplate
+  - .getTemplate
+  - .useTemplate
+  - .sprintf
 ------
+
+
+
+----- todo ----
+- [ ] improve spinners
+- [ ] autoprogress into here out of cli pkg
+- [ ] debug (for internal process - can have like .actionLog scoped array & disable it if envVar or pkgConfig - have a unified lib for this, use funwithflags)
+- [ ] modular exports for usage as just pkgs and such minimal would make easier presets
+- [ ] weights with actions (sms, email, file, api call, pkgjson config)
+- [ ] .config('key', 'val') for cross-instance variable configuration
+
